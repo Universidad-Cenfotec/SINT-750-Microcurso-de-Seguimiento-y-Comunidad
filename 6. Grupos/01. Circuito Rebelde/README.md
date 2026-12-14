@@ -8,7 +8,8 @@
 
 ## Entregas
 
-En **cada entregable** el grupo debe subir a esta carpeta, junto con la entrega, la [Hoja de evaluación del trabajo grupal y la participación](../Hoja_Evaluacion_Trabajo_Grupal.docx) completa, con el nombre `Reto-N_Hoja_Evaluacion.docx`.
+En **cada entregable** el grupo debe subir a esta carpeta, junto con la entrega, la [Hoja de evaluación del trabajo grupal y la participación](https://docs.google.com/document/d/1jzYTD1SNefbHV_r7pvsFKGMwX300GYA6/edit?usp=sharing&ouid=100405102089466820923&rtpof=true&sd=true) completa, con el nombre `Reto-N_Hoja_Evaluación.docx`.
+
 
 | Entregable | Enlace a la entrega | Hoja de evaluación |
 |---|---|---|
