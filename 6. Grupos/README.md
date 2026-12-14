@@ -4,7 +4,7 @@ Espacio para las carpetas y entregas de cada grupo.
 
 ## Regla para cada entregable
 
-En **cada entregable**, además del trabajo solicitado, el grupo debe completar la **[Hoja de evaluación del trabajo grupal y la participación](../Hoja_Evaluacion_Trabajo_Grupal.docx)** y adjuntarla al reporte que se entrega en Moodle.
+En **cada entregable**, además del trabajo solicitado, el grupo debe completar la **[Hoja de evaluación del trabajo grupal y la participación](https://docs.google.com/document/d/1jzYTD1SNefbHV_r7pvsFKGMwX300GYA6/edit?usp=sharing&ouid=100405102089466820923&rtpof=true&sd=true)** y adjuntarla al reporte que se entrega en Moodle.
 
 
 1. Descarguen la plantilla `Hoja_Evaluacion_Trabajo_Grupal.docx`.
